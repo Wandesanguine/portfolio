@@ -45,7 +45,7 @@ const BlurFadeText = ({
               exit="hidden"
               variants={combinedVariants}
               transition={{
-                repeat: Infinity,
+                repeat: 0,
                 repeatType: "reverse",
                 delay: delay + i * characterDelay,
                 ease: "easeOut",
