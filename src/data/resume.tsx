@@ -2,31 +2,25 @@ import { Icons } from "@/components/icons";
 import { CodeIcon, HomeIcon, NotebookIcon, PencilLine } from "lucide-react";
 
 export const DATA = {
-  name: "Oluwashina",
-  initials: "PH",
+  name: "Yewande",
+  initials: "AY",
   url: "https://pharmack.tech",
   location: "Nigeria",
-  description: "Software Engineer | Web Developer",
+  description: "Software Engineer | Frontend Developer",
   summary:
-    "As a passionate software developer, I specialize in building efficient, user-friendly web applications. My experience in web development has provided me with a strong foundation in modern technologies, frameworks, and best practices, allowing me to deliver high-quality solutions.",
-  avatarUrl: "/me.jpeg",
+    "As a passionate Frontend Developer, I focus on building responsive, intuitive, and user-friendly web applications. My journey in web development has equipped me with a solid foundation in modern technologies such as HTML, CSS, JavaScript, React, and Next.js. I enjoy transforming ideas into functional digital experiences while continuously exploring new tools and best practices to create efficient, maintainable, and meaningful solutions.",
+  avatarUrl: "/me.jpg",
   skills: [
+    "HTML5",
+    "CSS3",
+    "Tailwind CSS",
+    "Javascript",
     "React",
+    "Redux Toolkit",
+    "React Router",
+    "REST API Integration",
     "Next.js",
-    "Typescript",
-    "Node.js",
-    "Express",
-    "Go",
-    "GORM",
-    "Gin",
-    "Git",
-    "Github",
-    "Prisma",
-    "MongoDB",
-    "Postgres",
-    "Redis",
-    "AWS",
-    "Docker",
+    "Git & GitHub",
   ],
   navbar: [
     { href: "/", icon: HomeIcon, label: "Home" },
@@ -35,25 +29,25 @@ export const DATA = {
     // { href: "#", icon: PencilLine, label: "Notes" },
   ],
   contact: {
-    email: "olumofe6@gmail.com",
+    email: "adeyemiwande8@gmail.com",
     social: {
       GitHub: {
         name: "GitHub",
-        url: "https://github.com/pharm-ack",
+        url: "https://github.com/Wandesanguine",
         icon: Icons.github,
 
         navbar: true,
       },
       LinkedIn: {
         name: "LinkedIn",
-        url: "https://ng.linkedin.com/in/pharm-ack",
+        url: "https://www.linkedin.com/in/joseph1809",
         icon: Icons.linkedin,
 
         navbar: true,
       },
       X: {
         name: "X",
-        url: "https://x.com/pharm_ack",
+        url: "https://x.com/wande113",
         icon: Icons.x,
 
         navbar: true,
@@ -69,126 +63,70 @@ export const DATA = {
   },
   education: [
     {
-      school: "Fitzzy System Institute",
-      degree: "Cetificate in System Engineer",
-      logoUrl: "/Fitzzy.jpg",
-      start: "2014",
-      end: "2016",
+      school: "Self thought at Linkedin Learning",
+      degree: "Cetificate in HTML5 and CSS3",
+      logoUrl: "/linkedin-logo.png",
+      start: "2020",
+      end: "2021",
+    },
+    {
+      school: "Self thought at Super Simple Dev on Youtube",
+      degree: "Completed full Vanilla Javascript Course on the chanel",
+      logoUrl: "/youtube-logo.jpg",
+      start: "2022",
+      end: "2023",
+    },
+    {
+      school: "Self thought at Udemy",
+      degree:
+        "Completed The Ultimate React Course 2025: React, Next.js, Redux & More by Jonas Schmedtmann",
+      logoUrl: "/udemy-logo.jpg",
+      start: "2025",
+      end: "2026",
     },
   ],
   projects: [
     {
-      title: "Cbayt Studio",
-      href: "https://cbayt.com/",
+      title: "Tourist Hub",
+      href: "https://tourist-hub-nine.vercel.app/",
       //dates: "Sept 2024 - Present",
       active: true,
       description:
-        "Cbayt Studio is a creative agency specializing in digital solutions and innovative design. We help businesses transform their ideas into reality with cutting-edge technology and creative strategies.",
+        "Tourist Hub is a responsive country-exploration web application built with React. It integrates the REST Countries API to provide detailed information about countries, allowing users to explore destinations, mark countries as visited or planned, and switch between light and dark themes. The project focuses on creating an interactive and user-friendly browsing experience.",
       technologies: [
-        "Next.js",
-        "Typescript",
-        "TailwindCSS",
-        "Shadcn UI",
-        "Framer Motion",
-        "Pwa",
+        "React",
+        "Javascript",
+        "CSS",
+        "Rest Countries API",
+        "Vercel",
       ],
       links: [
         {
           type: "Website",
-          href: "https://cbayt.com/",
+          href: "https://tourist-hub-nine.vercel.app/",
           icon: <Icons.globe className="size-3" />,
         },
       ],
-      image: "/cbayt.jpg",
+      image: "/tourist-hub.png",
       // video:
       //   "https://pub-83c5db439b40468498f97946200806f7.r2.dev/chat-collect.mp4",
     },
     {
-      title: "Pennypay - Pennypay",
-      href: "https://www.pennypay.ng/",
+      title: "Lyamin Digital Studio Website",
+      href: "https://www.lyamin.tech/",
       //dates: "Sept 2024 - Present",
       active: true,
       description:
-        "Pennypay is a fintech company focused on providing innovative financial solutions for individuals and businesses. We aim to simplify financial management and empower users with tools to make informed decisions.",
-      technologies: [
-        "Next.js",
-        "Shadcn UI",
-        "TailwindCSS",
-        "Typescript",
-        "MongoDB",
-        "Prisma",
-        "Nodejs",
-        "Expressjs",
-        "Firebase",
-        "Framer Motion",
-      ],
+        "Lyamin Digital Studio is a modern digital agency website built to showcase web development services and establish an online presence for the brand. It features a responsive interface, service showcases, client enquiry form, email integration and social media links, providing visitors with a simple way to explore services and connect with the studio.",
+      technologies: ["React", "CSS", "Resend", "Javascript", "Vercel"],
       links: [
         {
           type: "Website",
-          href: "https://www.pennypay.ng/",
+          href: "https://www.lyamin.tech/",
           icon: <Icons.globe className="size-3" />,
         },
       ],
-      image: "/pennypay.jpg",
-      // video:
-      //   "https://pub-83c5db439b40468498f97946200806f7.r2.dev/chat-collect.mp4",
-    },
-    {
-      title: "Affluence - Affluence",
-      href: "https://www.affluenceng.com/",
-      //dates: "Sept 2024 - Present",
-      active: true,
-      description:
-        "Affluence is a financial technology company dedicated to providing innovative solutions for individuals and businesses. We strive to make financial management simple and accessible for everyone.",
-      technologies: [
-        "Next.js",
-        "Shadcn UI",
-        "TailwindCSS",
-        "Typescript",
-        "MongoDB",
-        "Prisma",
-        "Nodejs",
-        "Expressjs",
-        "Firebase",
-        "Framer Motion",
-      ],
-      links: [
-        {
-          type: "Website",
-          href: "https://www.affluenceng.com/",
-          icon: <Icons.globe className="size-3" />,
-        },
-      ],
-      image: "/affluence.jpg",
-      // video:
-      //   "https://pub-83c5db439b40468498f97946200806f7.r2.dev/chat-collect.mp4",
-    },
-    {
-      title: "CozaConnect - COZA Connect",
-      href: "https://ft.cozaconnect.com/",
-      //dates: "Sept 2024 - Present",
-      active: true,
-      description:
-        "A community engagement platform designed to help users connect, grow, and stay spiritually accountable within the COZA network. With user-centric signup, personal buddy support, and seamless navigation, it makes joining and participating in community life effortless and meaningful.",
-      technologies: [
-        "Next.js",
-        "Shadcn UI",
-        "TailwindCSS",
-        "Typescript",
-        "Prisma",
-        "Nodejs",
-        "Expressjs",
-        "MongoDB",
-        "Firebase",
-      ],
-      links: [
-        {
-          type: "Website",
-          href: "https://ft.cozaconnect.com/",
-          icon: <Icons.globe className="size-3" />,
-        },
-      ],
-      image: "/coza-connect.png",
+      image: "/lyamin-website.png",
       // video:
       //   "https://pub-83c5db439b40468498f97946200806f7.r2.dev/chat-collect.mp4",
     },
